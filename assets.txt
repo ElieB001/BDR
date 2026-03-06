@@ -1,0 +1,7 @@
+LA-BAIE-DES-ROMANCES/
+  index.html
+  assets/
+    hotel-drone.jpg
+    galerie-1.jpg
+    galerie-2.jpg
+    
